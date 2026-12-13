@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.bak
+*-backup-*.json
+work/
+work-*/
+output/
